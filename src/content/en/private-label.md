@@ -77,6 +77,10 @@ Use it only if both the oil and the filling are covered by a valid certificate, 
 
 > Rules change, and they depend on your product. Have a regulatory adviser in your market approve the final text. Someone has to be legally responsible for the product there, and that is normally you or your importer.
 
+## Label design for EU and US markets {#label-design .prose}
+
+We provide our clients with a dedicated designer who prepares commercial product labels tailored to European and American regulatory standards, including the batch date and expiry date.
+
 ## Samples and approval {#samples .split img=oil1l nav=Samples}
 
 Ask for the oil first, then for a filled bottle. Keep two sealed bottles from the approved sample: one in the dark, one in normal light. Check them for leakage, label adhesion, colour and scent after a few weeks, before you release the whole run.

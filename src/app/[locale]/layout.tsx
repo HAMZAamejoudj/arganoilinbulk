@@ -18,7 +18,10 @@ import { JsonLd } from "@/components/JsonLd";
 const latin = localFont({ src: "../../fonts/manrope-latin-wght-normal.woff2", variable: "--font-latin", weight: "200 800", display: "swap" });
 const arabicFonts = [400, 600].map((w) => `/fonts/ibm-plex-sans-arabic-arabic-${w}-normal.woff2`);
 
-export const metadata: Metadata = { metadataBase: new URL(siteUrl) };
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  icons: { apple: "/icon.png" },
+};
 export const viewport: Viewport = { themeColor: "#f8f7f2" };
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));
 

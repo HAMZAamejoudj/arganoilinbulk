@@ -26,7 +26,7 @@ function Groups({ s, locale }: { s: Section; locale: Locale }) {
     return (
       <div className="faq">
         {s.groups.map((g) => (
-          <details key={g.id} id={g.id}><summary><h3>{g.title}</h3></summary><div className="faq-a"><Blocks blocks={g.blocks} locale={locale} label={g.title} /></div></details>
+          <details key={g.id} id={g.id}><summary><span className="faq-title">{g.title}</span></summary><div className="faq-a"><Blocks blocks={g.blocks} locale={locale} label={g.title} /></div></details>
         ))}
       </div>
     );
@@ -39,8 +39,8 @@ function Groups({ s, locale }: { s: Section; locale: Locale }) {
       {s.groups.map((g, i) => (
         <Item key={g.id}>
           {isApps && APPLICATION_ICONS[i] && (
-            <span className="group-icon" aria-hidden="true">
-              <Image src={APPLICATION_ICONS[i]} alt="" width={40} height={40} />
+            <span className="group-icon">
+              <Image src={APPLICATION_ICONS[i]} alt={g.title} width={40} height={40} />
             </span>
           )}
           <h3>{g.title}</h3>

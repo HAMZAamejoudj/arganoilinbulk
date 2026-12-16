@@ -8,7 +8,7 @@ updated: 2026-12-16
 
 ## Start with the grade {#grades .wide}
 
-Cosmetic and culinary argan oil come from the same kernel. Roasting separates them, and it changes the aroma, the keeping quality and the paperwork you need. Choose by what you are making.
+Cosmetic and culinary Moroccan argan oil in bulk, built for professional buyers, come from the same kernel. Roasting separates them, and it changes the aroma, the keeping quality and the paperwork you need. Choose by what you are making.
 
 ::grades
 

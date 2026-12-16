@@ -30,7 +30,7 @@ export function Footer({ locale }: { locale: Locale }) {
           </div>
         ))}
       </div>
-      <p className="wrap footer-legal">© {new Date().getFullYear()} {business.site}. {footer.rights} <span>{footer.operated}</span></p>
+      <p className="wrap footer-legal">© {new Date().getFullYear()} {business.site}. {footer.rights}</p>
     </footer>
   );
 }

@@ -77,6 +77,10 @@ Dénomination, quantité nette, date de durabilité minimale, conservation, nom 
 
 > Les règles évoluent et dépendent de votre produit. Faites valider le texte final par un conseil réglementaire de votre marché. Quelqu’un doit y être légalement responsable du produit : en général vous ou votre importateur.
 
+## Conception d’étiquettes aux normes européennes et américaines {#label-design .prose}
+
+Nous mettons à la disposition de nos clients un designer dédié pour préparer les étiquettes commerciales de vos produits selon les normes européennes et américaines, incluant la date de lot et la date de péremption.
+
 ## Échantillons et validation {#samples .split img=oil1l nav=Échantillons}
 
 Demandez d’abord l’huile, puis un flacon rempli. Gardez deux flacons fermés de l’échantillon validé : l’un dans l’obscurité, l’autre à la lumière normale. Contrôlez les fuites, l’adhérence de l’étiquette, la couleur et l’odeur après quelques semaines, avant de lancer toute la série.

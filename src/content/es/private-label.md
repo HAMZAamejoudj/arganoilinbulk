@@ -77,6 +77,10 @@ Denominación, cantidad neta, fecha de consumo preferente, conservación, nombre
 
 > Las normas cambian y dependen de su producto. Haga que un asesor regulatorio de su mercado apruebe el texto final. Alguien debe ser legalmente responsable del producto allí, y suele ser usted o su importador.
 
+## Diseño de etiquetas según normas europeas y estadounidenses {#label-design .prose}
+
+Ponemos a disposición de nuestros clientes un diseñador dedicado para preparar las etiquetas comerciales de sus productos conforme a las normas europeas y estadounidenses, incluyendo la fecha de lote y la fecha de caducidad.
+
 ## Muestras y aprobación {#samples .split img=oil1l nav=Muestras}
 
 Pida primero el aceite y después un frasco lleno. Guarde dos frascos cerrados de la muestra aprobada: uno a oscuras y otro con luz normal. Revise fugas, adherencia de la etiqueta, color y olor al cabo de unas semanas, antes de autorizar toda la producción.

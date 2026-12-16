@@ -76,7 +76,7 @@ export function Header({ locale, t }: { locale: Locale; t: Pick<Ui, "a11y" | "na
 
       <div className="wrap header-row">
         <Link href="/" className="logo" onClick={close} aria-label={`Argan Oil In Bulk, ${nav.home}`}>
-          <Image src="/images/brand/logo.webp" alt="" width={1056} height={416} sizes="150px" priority />
+          <Image src="/images/brand/logo.webp" alt="Argan Oil In Bulk" width={1056} height={416} sizes="150px" priority />
         </Link>
 
         <nav id="main-nav" className={mobile ? "nav is-open" : "nav"} aria-label={a11y.mainNav}>

@@ -11,7 +11,7 @@ export const business = {
   phone: "+212 726-864565",
   phoneHref: "+212726864565",
   whatsapp: "212726864565",
-  address: { street: "Rue Safe", postalCode: "40000", city: "Marrakech", country: "MA", verified: true },
+  address: { street: "Al Massar", postalCode: "40000", city: "Marrakech", country: "MA", verified: true },
   social: [
     "https://www.instagram.com/moroccanorganic/",
     "https://www.facebook.com/moroccanorganica/",
