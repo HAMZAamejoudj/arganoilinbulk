@@ -1,0 +1,58 @@
+import type { Ui } from "../en/ui";
+
+export const fr: Ui = {
+  a11y: { skip: "Aller au contenu", menu: "Ouvrir le menu", close: "Fermer", mainNav: "Navigation principale", language: "Langue", search: "Rechercher", breadcrumb: "Fil d’Ariane", onPage: "Sur cette page", gallery: "Photos", submenu: "Afficher les pages de la rubrique" },
+  nav: {
+    home: "Accueil", products: "Produits", allGrades: "Toutes les qualités et comparatif", cosmetic: "Huile d’argan cosmétique", culinary: "Huile d’argan alimentaire",
+    buying: "Achat en vrac", bulk: "Vrac et gros", packaging: "Conditionnements", calculator: "Calculateur de commande", privateLabel: "Marque blanche",
+    quality: "Qualité", qualityControl: "Contrôle qualité", documents: "Documents techniques", certifications: "Certifications", sourcing: "Origine et production",
+    benefits: "Bienfaits", blog: "Guides", company: "Entreprise", about: "À propos", faq: "FAQ", contact: "Contact", quote: "Demander un devis", privacy: "Politique de confidentialité", terms: "Conditions générales",
+  },
+  footer: { tagline: "L’huile d’argan marocaine pour fabricants, marques et importateurs. Rien d’autre.", operated: "Site exploité par Moroccan Organica, Marrakech", buy: "Acheter", learn: "Comprendre", company: "Entreprise", rights: "Tous droits réservés." },
+  grades: { cosmetic: "Cosmétique", culinary: "Alimentaire" },
+  packs: {
+    bottle1: { name: "Flacon 1 L", use: "Évaluation et lots pilotes" },
+    can5: { name: "Bidon 5 L", use: "Premières commandes et petites productions" },
+    can25: { name: "Bidon 25 L", use: "Remplissage régulier sans engin de levage" },
+    drum200: { name: "Fût 200 L", use: "Production suivie avec pompe vide-fût" },
+    ibc1000: { name: "IBC 1 000 L", use: "Lignes de remplissage industrielles" },
+  },
+  scale: { caption: "Contenants dessinés à la même échelle. Dimensions habituelles pour chaque type de contenant.", litres: "L" },
+  product: {
+    format: "Contenant", quantity: "Nombre de contenants", total: "Volume commandé", quote: "Demander un devis", sample: "Demander un échantillon", documents: "Demander les documents",
+    note: "La disponibilité, le prix et le contenant exact sont confirmés dans votre devis.", category: "Huile d’argan", see: "Voir la page complète", more: "Moins", plus: "Plus", view: "Afficher la photo",
+  },
+  calc: {
+    title: "Calculez votre commande", units: "Nombre de flacons", capacity: "Contenance du flacon (ml)", loss: "Perte au remplissage (%)", lossHelp: "Part de l’huile prélevée qui reste dans les tuyaux, filtres et cuves. Indiquez 0 si vous ne la connaissez pas.",
+    grade: "Qualité", pack: "Contenant de vrac", finished: "Huile dans les flacons finis", input: "Huile à commander", weight: "Poids net approximatif", weightNote: "Calculé avec la plage de densité publiée pour l’huile d’argan à 20 °C ({range} kg/L). Pour la facturation, utilisez la densité du certificat de votre lot.",
+    fill: "Contenants nécessaires", spare: "en surplus", exact: "remplissage exact", formula: "Huile à commander = volume fini ÷ (1 − perte). Estimation destinée à la planification.", send: "Reprendre ces chiffres dans une demande de devis", invalid: "Indiquez un nombre de flacons et une contenance supérieurs à zéro, et une perte de 0 à 50 %.", compare: "La même commande dans d’autres contenants", min: "Inférieur au minimum de 5 L publié par notre groupe pour le vrac. Interrogez-nous sur les échantillons.",
+  },
+  form: {
+    types: { quote: "Devis en vrac", sample: "Échantillon", documents: "Documents techniques", "private-label": "Projet de marque blanche", general: "Question générale" },
+    type: "De quoi avez-vous besoin ?", name: "Votre nom", company: "Société", email: "E-mail professionnel", phone: "Téléphone ou WhatsApp", country: "Pays de destination", application: "À quoi servira l’huile ?",
+    grade: "Qualité", gradeUnsure: "Pas encore décidé", organic: "Lot certifié biologique", organicOptions: { no: "Non requis", yes: "Requis", unsure: "Indiquez-moi ce qui est disponible" },
+    quantity: "Quantité", unit: "Unité", units: { L: "litres", kg: "kilogrammes", pcs: "flacons" }, pack: "Contenant", packAny: "Conseillez-moi", docs: "Documents souhaités",
+    docOptions: { coa: "Certificat d’analyse du lot (COA)", tds: "Fiche technique (TDS)", sds: "Fiche de données de sécurité (FDS)", inci: "Déclaration INCI", organic: "Certificat biologique", origin: "Certificat d’origine" },
+    wantSample: "Je souhaite un échantillon avant de commander", brand: "Nom de la marque", capacity: "Contenance et type de flacon", label: "Exigences d’étiquetage", details: "Autres informations utiles",
+    optional: "facultatif", send: "Envoyer la demande", sending: "Envoi en cours…", consent: "Ces informations servent uniquement à répondre à votre demande. Voir la politique de confidentialité.",
+    errors: { name: "Indiquez votre nom.", email: "Indiquez une adresse e-mail à laquelle vous répondre.", country: "Indiquez le pays de destination.", quantity: "Indiquez une quantité supérieure à zéro.", details: "Décrivez brièvement votre besoin.", summary: "Vérifiez les champs signalés." },
+    ok: "Votre demande a été envoyée. Nous répondrons à {email}.",
+    unconfigured: "Rien n’a été envoyé : l’envoi en ligne n’est pas encore activé sur ce site. Votre demande est prête à partir par e-mail ou WhatsApp.",
+    failed: "Votre demande n’a pas été envoyée. Réessayez, ou transmettez la même demande par e-mail ou WhatsApp.",
+    limited: "Trop de demandes depuis cette connexion. Patientez quelques minutes, ou utilisez l’e-mail ou WhatsApp.",
+    byEmail: "Envoyer par e-mail", byWhatsapp: "Envoyer sur WhatsApp", another: "Envoyer une autre demande",
+  },
+  contact: { email: "E-mail", phone: "Téléphone", whatsapp: "WhatsApp", address: "Adresse" },
+  search: { placeholder: "Rechercher un produit ou un guide", empty: "Aucune page ne correspond à « {q} ». Essayez un mot plus court, comme « fût » ou « peroxyde ».", hint: "Essayez « peroxyde », « fût » ou « densité »." },
+  blog: { updated: "Mis à jour le", read: "Lire le guide", related: "Autres guides", by: "Moroccan Organica" },
+  cta: { title: "Prêt à définir votre commande ?", text: "Indiquez la qualité, la quantité, le contenant et la destination. Ces quatre éléments suffisent pour un premier devis.", quote: "Demander un devis", calc: "Calculer une quantité" },
+  notFound: { title: "Cette page n’existe pas", text: "L’adresse est peut-être mal saisie, ou la page a été déplacée. Ces pages répondent à la plupart des questions.", home: "Aller à l’accueil" },
+  captions: { group: "Photo : Moroccan Organica" },
+  img: {
+    nuts: "Bidon d'huile d'argan 5 L avec deux flacons de 1 L Organica Group", kernels: "Amandons d'argan crus séchés au soleil avant pression à froid", sorting: "Amandons d'argan crus séchés au soleil avant pression à froid",
+    press: "Bidon d'huile d'argan 5 L et flacon 1 L avec étiquette de lot", discs: "Bidon d'huile d'argan 5 L et flacon 1 L avec étiquette de lot", drip: "Flacon scellé de 1 L d'huile d'argan dorée du Maroc",
+    filling: "Flacons d'huile d'argan et flacons compte-gouttes en marque blanche", oil1l: "Flacon scellé de 1 L d'huile d'argan dorée du Maroc", droppers: "Rangées de flacons compte-gouttes ambrés 30 ml d'huile d'argan bio",
+    capped: "Flacons d'huile d'argan et flacons compte-gouttes en marque blanche", jerrycans: "Deux bidons de 5 L d'huile d'argan en vrac côte à côte", cartons: "Lot de vingt bidons de 5 L d'huile d'argan prêts pour le gros",
+    drums: "Lot de vingt bidons de 5 L d'huile d'argan prêts pour le gros", ibcRow: "Grand lot de gros de bidons de 5 L d'huile d'argan en entrepôt", ibcWrapped: "Grand lot de gros de bidons de 5 L d'huile d'argan en entrepôt", loading: "Grand lot de gros de bidons de 5 L d'huile d'argan en entrepôt",
+  },
+};

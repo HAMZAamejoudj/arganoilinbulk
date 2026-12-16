@@ -1,0 +1,58 @@
+import type { Ui } from "../en/ui";
+
+export const es: Ui = {
+  a11y: { skip: "Ir al contenido", menu: "Abrir el menú", close: "Cerrar", mainNav: "Navegación principal", language: "Idioma", search: "Buscar", breadcrumb: "Ruta de navegación", onPage: "En esta página", gallery: "Fotos", submenu: "Mostrar las páginas de" },
+  nav: {
+    home: "Inicio", products: "Productos", allGrades: "Todos los grados y comparativa", cosmetic: "Aceite de argán cosmético", culinary: "Aceite de argán culinario",
+    buying: "Compra a granel", bulk: "Granel y mayoristas", packaging: "Envases", calculator: "Calculadora de pedido", privateLabel: "Marca blanca",
+    quality: "Calidad", qualityControl: "Control de calidad", documents: "Documentos técnicos", certifications: "Certificaciones", sourcing: "Origen y producción",
+    benefits: "Beneficios", blog: "Guías", company: "Empresa", about: "Quiénes somos", faq: "Preguntas frecuentes", contact: "Contacto", quote: "Pedir presupuesto", privacy: "Política de privacidad", terms: "Términos y condiciones",
+  },
+  footer: { tagline: "Aceite de argán marroquí para fabricantes, marcas e importadores. Nada más.", operated: "Sitio operado por Moroccan Organica, Marrakech", buy: "Comprar", learn: "Aprender", company: "Empresa", rights: "Todos los derechos reservados." },
+  grades: { cosmetic: "Cosmético", culinary: "Culinario" },
+  packs: {
+    bottle1: { name: "Botella de 1 L", use: "Evaluación y lotes piloto" },
+    can5: { name: "Garrafa de 5 L", use: "Primeros pedidos y producción pequeña" },
+    can25: { name: "Garrafa de 25 L", use: "Envasado regular sin equipo de elevación" },
+    drum200: { name: "Bidón de 200 L", use: "Producción continua con bomba de bidón" },
+    ibc1000: { name: "IBC de 1000 L", use: "Líneas de envasado industriales" },
+  },
+  scale: { caption: "Envases dibujados a la misma escala. Medidas habituales de cada tipo de envase.", litres: "L" },
+  product: {
+    format: "Envase", quantity: "Número de envases", total: "Volumen del pedido", quote: "Pedir presupuesto", sample: "Pedir una muestra", documents: "Pedir documentos",
+    note: "La disponibilidad, el precio y el envase exacto se confirman en su presupuesto.", category: "Aceite de argán", see: "Ver la página completa", more: "Menos", plus: "Más", view: "Mostrar la foto",
+  },
+  calc: {
+    title: "Calcule su pedido", units: "Número de frascos", capacity: "Capacidad del frasco (ml)", loss: "Merma de envasado (%)", lossHelp: "Parte del aceite extraído que se queda en mangueras, filtros y depósitos. Indique 0 si no la conoce.",
+    grade: "Grado", pack: "Envase a granel", finished: "Aceite en los frascos terminados", input: "Aceite que debe pedir", weight: "Peso neto aproximado", weightNote: "Calculado con el intervalo de densidad publicado para el aceite de argán a 20 °C ({range} kg/L). Para facturar, use la densidad del certificado de su lote.",
+    fill: "Envases necesarios", spare: "de sobra", exact: "se llena justo", formula: "Aceite que debe pedir = volumen terminado ÷ (1 − merma). Es una estimación para planificar.", send: "Usar estas cifras en una solicitud de presupuesto", invalid: "Indique un número de frascos y una capacidad mayores que cero, y una merma del 0 al 50 %.", compare: "El mismo pedido en otros envases", min: "Por debajo del mínimo de 5 L que publica nuestro grupo para granel. Pregúntenos por las muestras.",
+  },
+  form: {
+    types: { quote: "Presupuesto a granel", sample: "Muestra", documents: "Documentos técnicos", "private-label": "Proyecto de marca blanca", general: "Consulta general" },
+    type: "¿Qué necesita?", name: "Su nombre", company: "Empresa", email: "Correo profesional", phone: "Teléfono o WhatsApp", country: "País de destino", application: "¿Para qué usará el aceite?",
+    grade: "Grado", gradeUnsure: "Aún no lo sé", organic: "Lote con certificado ecológico", organicOptions: { no: "No es necesario", yes: "Necesario", unsure: "Indíquenme qué hay disponible" },
+    quantity: "Cantidad", unit: "Unidad", units: { L: "litros", kg: "kilogramos", pcs: "frascos" }, pack: "Envase", packAny: "Aconséjenme", docs: "Documentos que necesita",
+    docOptions: { coa: "Certificado de análisis del lote (COA)", tds: "Ficha técnica (TDS)", sds: "Ficha de datos de seguridad (FDS)", inci: "Declaración INCI", organic: "Certificado ecológico", origin: "Certificado de origen" },
+    wantSample: "Quiero una muestra antes de pedir", brand: "Nombre de la marca", capacity: "Capacidad y tipo de frasco", label: "Requisitos de etiquetado", details: "Otros datos que debamos conocer",
+    optional: "opcional", send: "Enviar solicitud", sending: "Enviando…", consent: "Usamos estos datos solo para responder a su solicitud. Consulte la política de privacidad.",
+    errors: { name: "Indique su nombre.", email: "Indique un correo al que podamos responder.", country: "Indique el país de destino.", quantity: "Indique una cantidad mayor que cero.", details: "Cuéntenos brevemente qué necesita.", summary: "Revise los campos marcados." },
+    ok: "Su solicitud se ha enviado. Responderemos a {email}.",
+    unconfigured: "No se ha enviado nada: el envío en línea aún no está activado en este sitio. Su solicitud está lista para enviarla por correo o WhatsApp.",
+    failed: "Su solicitud no se ha enviado. Inténtelo de nuevo o envíe los mismos datos por correo o WhatsApp.",
+    limited: "Demasiadas solicitudes desde esta conexión. Espere unos minutos o use el correo o WhatsApp.",
+    byEmail: "Enviar por correo", byWhatsapp: "Enviar por WhatsApp", another: "Enviar otra solicitud",
+  },
+  contact: { email: "Correo", phone: "Teléfono", whatsapp: "WhatsApp", address: "Dirección" },
+  search: { placeholder: "Buscar productos y guías", empty: "Ninguna página coincide con «{q}». Pruebe con una palabra más corta, como «bidón» o «peróxidos».", hint: "Pruebe con «peróxidos», «bidón» o «densidad»." },
+  blog: { updated: "Actualizado el", read: "Leer la guía", related: "Más guías", by: "Moroccan Organica" },
+  cta: { title: "¿Listo para definir su pedido?", text: "Indique el grado, la cantidad, el envase y el destino. Con esos cuatro datos basta para un primer presupuesto.", quote: "Pedir presupuesto", calc: "Calcular una cantidad" },
+  notFound: { title: "Esta página no existe", text: "Puede que la dirección esté mal escrita o que la página se haya movido. Estas páginas responden a la mayoría de las dudas.", home: "Ir al inicio" },
+  captions: { group: "Foto: Moroccan Organica" },
+  img: {
+    nuts: "Garrafa de aceite de argán de 5 L junto a dos botellas de 1 L de Organica Group", kernels: "Almendras de argán crudas secadas al sol listas para prensado en frío", sorting: "Almendras de argán crudas secadas al sol listas para prensado en frío",
+    press: "Garrafa de aceite de argán de 5 L y botella de 1 L con etiqueta de lote", discs: "Garrafa de aceite de argán de 5 L y botella de 1 L con etiqueta de lote", drip: "Botella sellada de 1 L de aceite de argán dorado marroquí",
+    filling: "Botellas de aceite de argán y frascos cuentagotas para marca blanca", oil1l: "Botella sellada de 1 L de aceite de argán dorado marroquí", droppers: "Filas de frascos cuentagotas de vidrio ámbar de 30 ml de aceite de argán orgánico",
+    capped: "Botellas de aceite de argán y frascos cuentagotas para marca blanca", jerrycans: "Dos garrafas de 5 L de aceite de argán a granel juntas", cartons: "Lote de veinte garrafas de 5 L de aceite de argán para venta al por mayor",
+    drums: "Lote de veinte garrafas de 5 L de aceite de argán para venta al por mayor", ibcRow: "Gran lote mayorista de garrafas de aceite de argán de 5 L en almacén", ibcWrapped: "Gran lote mayorista de garrafas de aceite de argán de 5 L en almacén", loading: "Gran lote mayorista de garrafas de aceite de argán de 5 L en almacén",
+  },
+};

@@ -1,0 +1,58 @@
+export const en = {
+  a11y: { skip: "Skip to content", menu: "Open menu", close: "Close", mainNav: "Main", language: "Language", search: "Search", breadcrumb: "Breadcrumb", onPage: "On this page", gallery: "Photos", submenu: "Show pages under" },
+  nav: {
+    home: "Home", products: "Products", allGrades: "All grades and comparison", cosmetic: "Cosmetic argan oil", culinary: "Culinary argan oil",
+    buying: "Buying in bulk", bulk: "Bulk and wholesale", packaging: "Packaging formats", calculator: "Order calculator", privateLabel: "Private label",
+    quality: "Quality", qualityControl: "Quality control", documents: "Technical documents", certifications: "Certifications", sourcing: "Sourcing and production",
+    benefits: "Benefits", blog: "Guides", company: "Company", about: "About us", faq: "FAQ", contact: "Contact", quote: "Request a quote", privacy: "Privacy policy", terms: "Terms and conditions",
+  },
+  footer: { tagline: "Moroccan argan oil for manufacturers, brands and importers. Nothing else.", operated: "Operated by Moroccan Organica, Marrakech", buy: "Buy", learn: "Learn", company: "Company", rights: "All rights reserved." },
+  grades: { cosmetic: "Cosmetic", culinary: "Culinary" },
+  packs: {
+    bottle1: { name: "1 L bottle", use: "Evaluation and pilot batches" },
+    can5: { name: "5 L jerrycan", use: "First orders and small production" },
+    can25: { name: "25 L jerrycan", use: "Regular filling without lifting gear" },
+    drum200: { name: "200 L drum", use: "Steady production with a drum pump" },
+    ibc1000: { name: "1,000 L IBC", use: "Industrial filling lines" },
+  },
+  scale: { caption: "Container outlines drawn to one scale. Sizes are typical for each container class.", litres: "L" },
+  product: {
+    format: "Container", quantity: "Containers", total: "Order volume", quote: "Request a quote", sample: "Request a sample", documents: "Request documents",
+    note: "Availability, price and the exact container are confirmed in your quotation.", category: "Argan oil", see: "See the full page", more: "Fewer", plus: "More", view: "Show photo",
+  },
+  calc: {
+    title: "Work out your order", units: "Number of bottles", capacity: "Bottle size (ml)", loss: "Filling loss (%)", lossHelp: "Share of the oil you draw that stays in hoses, filters and tanks. Use 0 if you don't know.",
+    grade: "Grade", pack: "Bulk container", finished: "Oil in finished bottles", input: "Oil to order", weight: "Approximate net weight", weightNote: "Calculated with the published density range for argan oil at 20 °C ({range} kg/L). Use the density on your batch certificate for invoicing.",
+    fill: "Containers needed", spare: "left over", exact: "fills exactly", formula: "Oil to order = finished volume ÷ (1 − loss). This is an estimate for planning.", send: "Use these figures in a quote request", invalid: "Enter a bottle count and size above zero, and a loss from 0 to 50%.", compare: "Same order in other containers", min: "Below the 5 L minimum our group publishes for bulk orders. Ask us about samples.",
+  },
+  form: {
+    types: { quote: "Bulk quotation", sample: "Sample", documents: "Technical documents", "private-label": "Private label project", general: "General question" },
+    type: "What do you need?", name: "Your name", company: "Company", email: "Business email", phone: "Phone or WhatsApp", country: "Destination country", application: "What will you use the oil for?",
+    grade: "Grade", gradeUnsure: "Not sure yet", organic: "Certified organic lot", organicOptions: { no: "Not required", yes: "Required", unsure: "Tell me what is available" },
+    quantity: "Quantity", unit: "Unit", units: { L: "litres", kg: "kilograms", pcs: "bottles" }, pack: "Container", packAny: "Advise me", docs: "Documents you need",
+    docOptions: { coa: "Batch certificate of analysis (COA)", tds: "Technical data sheet (TDS)", sds: "Safety data sheet (SDS)", inci: "INCI declaration", organic: "Organic certificate", origin: "Certificate of origin" },
+    wantSample: "I'd like a sample before ordering", brand: "Brand name", capacity: "Bottle size and type", label: "Label requirements", details: "Anything else we should know",
+    optional: "optional", send: "Send request", sending: "Sending…", consent: "We use these details only to answer your request. See the privacy policy.",
+    errors: { name: "Enter your name.", email: "Enter an email address we can reply to.", country: "Enter the destination country.", quantity: "Enter a quantity above zero.", details: "Tell us briefly what you need.", summary: "Check the marked fields." },
+    ok: "Your request has been sent. We'll reply to {email}.",
+    unconfigured: "Nothing was sent: online sending isn't switched on for this site yet. Your brief is ready to send by email or WhatsApp instead.",
+    failed: "Your request wasn't sent. Try again, or send the same brief by email or WhatsApp.",
+    limited: "Too many requests from this connection. Wait a few minutes, or use email or WhatsApp.",
+    byEmail: "Send by email", byWhatsapp: "Send on WhatsApp", another: "Send another request",
+  },
+  contact: { email: "Email", phone: "Phone", whatsapp: "WhatsApp", address: "Address" },
+  search: { placeholder: "Search products and guides", empty: "No page matches “{q}”. Try a shorter word, such as “drum” or “peroxide”.", hint: "Try “peroxide”, “drum” or “density”." },
+  blog: { updated: "Updated", read: "Read the guide", related: "More guides", by: "Moroccan Organica" },
+  cta: { title: "Ready to specify an order?", text: "Send the grade, quantity, container and destination. Those four facts are enough for a first quotation.", quote: "Request a quote", calc: "Calculate a quantity" },
+  notFound: { title: "This page doesn't exist", text: "The address may be mistyped, or the page may have moved. These pages cover most questions.", home: "Go to the homepage" },
+  captions: { group: "Photo: Moroccan Organica" },
+  img: {
+    nuts: "5L bulk argan oil jerrycan alongside two 1L bottles by Organica Group", kernels: "Sun-dried raw argan kernels ready for cold pressing", sorting: "Sun-dried raw argan kernels ready for cold pressing",
+    press: "5L argan oil jerrycan and 1L bottle with batch label", discs: "5L argan oil jerrycan and 1L bottle with batch label", drip: "1L sealed bottle of golden Moroccan argan oil",
+    filling: "Clear argan oil bottles and bubble-wrapped private-label dropper bottles", oil1l: "1L sealed bottle of golden Moroccan argan oil", droppers: "Rows of 30ml amber glass organic argan oil dropper bottles",
+    capped: "Clear argan oil bottles and bubble-wrapped private-label dropper bottles", jerrycans: "Two 5L bulk argan oil jerrycans side by side", cartons: "Batch of twenty 5L argan oil jerrycans arranged for wholesale",
+    drums: "Batch of twenty 5L argan oil jerrycans arranged for wholesale", ibcRow: "Large wholesale batch of 5L argan oil jerrycans in warehouse", ibcWrapped: "Large wholesale batch of 5L argan oil jerrycans in warehouse", loading: "Large wholesale batch of 5L argan oil jerrycans in warehouse",
+  },
+};
+
+export type Ui = typeof en;
