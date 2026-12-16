@@ -43,7 +43,7 @@ function Groups({ s, locale }: { s: Section; locale: Locale }) {
               <Image src={APPLICATION_ICONS[i]} alt={g.title} width={40} height={40} />
             </span>
           )}
-          <h3>{g.title}</h3>
+          <p className="group-title">{g.title}</p>
           <Blocks blocks={g.blocks} locale={locale} label={g.title} />
         </Item>
       ))}

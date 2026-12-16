@@ -24,4 +24,4 @@ export const business = {
 } as const;
 
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.arganoilinbulk.com").replace(/\/$/, "");
-export const indexingAllowed = process.env.ALLOW_INDEXING === "true";
+export const indexingAllowed = process.env.ALLOW_INDEXING !== "false";

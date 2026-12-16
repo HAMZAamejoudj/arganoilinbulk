@@ -76,7 +76,7 @@ export function Calculator({ locale, t, grades, packs: names, litre, density, de
               </ul>
             </div>
             {input < business.minimums.bulkLitres.value && <p className="callout">{t.min}</p>}
-            <Link className="btn btn-light" href={`/request-quote?${query}`}>{t.send}</Link>
+            <Link className="btn btn-light" href={`/request-quote?${query}`} rel="nofollow">{t.send}</Link>
             <p className="calc-note">{t.formula} {t.weightNote.replace("{range}", `\u2066${densityText}\u2069`)}</p>
           </>
         )}

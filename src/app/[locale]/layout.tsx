@@ -20,7 +20,7 @@ const arabicFonts = [400, 600].map((w) => `/fonts/ibm-plex-sans-arabic-arabic-${
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  icons: { apple: "/icon.png" },
+  icons: { icon: "/icon.png", shortcut: "/icon.png", apple: "/icon.png" },
 };
 export const viewport: Viewport = { themeColor: "#f8f7f2" };
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));

@@ -37,8 +37,8 @@ export function ProductOrder({ locale, grade, t, packs: names, litre }: { locale
       </div>
       <Link className="btn" href={`/request-quote?${query}&quantity=${litres}&unit=L`}>{t.quote}</Link>
       <p className="order-links">
-        <Link href={`/request-quote?type=sample&${query}`}>{t.sample}</Link>
-        <Link href={`/request-quote?type=documents&${query}`}>{t.documents}</Link>
+        <Link href={`/request-quote?type=sample&${query}`} rel="nofollow">{t.sample}</Link>
+        <Link href={`/request-quote?type=documents&${query}`} rel="nofollow">{t.documents}</Link>
       </p>
       <p className="muted">{t.note}</p>
     </div>

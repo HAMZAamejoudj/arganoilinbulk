@@ -1,6 +1,6 @@
 ---
 title: Argan Oil in Bulk from Morocco | Cosmetic & Culinary Grades
-description: Moroccan argan oil in bulk for manufacturers, brands and importers. Compare cosmetic and culinary grades, plan containers from 5 L to 1,000 L and request a quote.
+description: Moroccan argan oil in bulk for brands and manufacturers. Compare cosmetic and culinary grades, 5 L to 1,000 L containers, and request a quote.
 h1: Moroccan argan oil in bulk, built for professional buyers
 lead: Two grades of argan oil, cosmetic and culinary, in containers from a 5-litre jerrycan to a 1,000-litre IBC. Choose a grade, work out your volume, and ask for the batch documents before you order.
 updated: 2026-12-16
